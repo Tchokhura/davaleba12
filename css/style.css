@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "Inter-regular";
+  src: url("../fonts/Inter18pt-Regular.woff2") format("woff2"),
+    url("../fonts/Inter18pt-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter-bold";
+  src: url("../fonts/Inter18pt-Bold.woff2") format("woff2"),
+    url("../fonts/Inter18pt-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+* {
+  font-family: "Inter-regular";
+}
+h2,
+h3 {
+  font-family: "Inter-bold";
+}
+.card {
+  @apply w-full max-w-[470px] h-[168px] flex gap-[19px] items-center mb-9 border-b border-[#bbafaf] pb-[18px];
+}
+.card-img {
+  @apply max-w-[125px] h-[168px] w-full object-cover rounded-[5px];
+}
